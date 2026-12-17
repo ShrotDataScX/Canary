@@ -7,3 +7,4 @@ python-dotenv>=1.0
 jupyter>=1.0
 matplotlib>=3.7
 yfinance>=0.2.40
+beautifulsoup4
