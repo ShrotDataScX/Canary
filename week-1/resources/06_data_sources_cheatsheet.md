@@ -46,7 +46,7 @@ Gotchas: metrics may be **missing** for recent/unanalyzed CVEs; multiple CVSS ve
 | **Filing document** | `https://www.sec.gov/Archives/edgar/data/<cik>/<accession-no-dashes>/<primaryDocument>` |
 | **Structured financials** | `https://data.sec.gov/api/xbrl/companyfacts/CIK##########.json` (XBRL numbers, stretch goal) |
 | **Docs** | <https://www.sec.gov/search-filings/edgar-application-programming-interfaces> |
-| **Full-text search (web UI)** | <https://efts.sec.gov/LatestSearch/> via <https://www.sec.gov/edgar/search/> (use for manual exploration) |
+| **Full-text search (web UI)** | <https://www.sec.gov/edgar/search/> via <https://www.sec.gov/edgar/search/> (use for manual exploration) |
 | **Auth / limits** | **No key, but a descriptive `User-Agent` with your name+email is mandatory.** Max **10 requests/second**; exceeding it can get your IP blocked |
 
 Submissions JSON: `filings.recent` is a *columnar* dict (`form`, `filingDate`, `accessionNumber`, `primaryDocument`, `items`, …) → `pd.DataFrame(data["filings"]["recent"])`. Older filings are listed in `filings.files[]` as extra JSON files.
