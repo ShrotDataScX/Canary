@@ -80,7 +80,7 @@ def main() -> None:
             print(f"  {row['filingDate']}  {row['accessionNumber']}{items}\n    {url}")
         print()
 
-    cyber = df[(df["form"] == "8-K") & df["items"].fillna("").str.contains("1.05")]
+    cyber = df[(df["form"] == "8-K") & df["items"].fillna("").str.contains("1.05", regex=False)]
     print(f"8-Ks with Item 1.05 (material cybersecurity incident) in the recent "
           f"window: {len(cyber)}")
     print("\nTask: open one 10-K link in your browser and find Item 1A (Risk Factors). "
