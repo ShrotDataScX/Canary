@@ -20,6 +20,10 @@ import sys
 
 import requests
 
+from dotenv import load_dotenv
+
+load_dotenv()
+
 NVD_URL = "https://services.nvd.nist.gov/rest/json/cves/2.0"
 
 

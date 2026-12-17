@@ -21,6 +21,10 @@ import sys
 import pandas as pd
 import requests
 
+from dotenv import load_dotenv
+
+load_dotenv()
+
 TICKER_MAP_URL = "https://www.sec.gov/files/company_tickers.json"
 SUBMISSIONS_URL = "https://data.sec.gov/submissions/CIK{cik:010d}.json"
 
